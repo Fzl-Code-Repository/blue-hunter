@@ -412,7 +412,21 @@ route('GET', '/api/watchlist', async (q, p, b, u) => {
   const list = store.watch[u] || [];
   const qs = list.length ? await D.quote(list.map((x) => x.code)) : [];
   const byCode = Object.fromEntries(qs.map((x) => [x.code, x]));
-  return list.map((x) => ({ ...x, quote: byCode[x.code] || null }));
+  // 前端 web/watchlist.html 的 rowHTML 读的是扁平字段 price/pct/since_price/since_pct/added_at，
+  // 旧版只给 {added, added_price, quote:{...}} → 表格全渲染成 `--`。这里摊平并补算加入以来收益。
+  return list.map((x) => {
+    const r = byCode[x.code] || null;
+    const price = r ? r.price : null;
+    const sp = x.added_price;
+    const sincePct = (price != null && sp) ? +(((price - sp) / sp) * 100).toFixed(2) : null;
+    const d = new Date(x.added || Date.now());
+    return {
+      ...x,
+      price, pct: r ? r.pct : null, since_price: sp, since_pct: sincePct,
+      added_at: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`,
+      quote: r
+    };
+  });
 }, { auth: false });
 route('POST', '/api/watchlist', async (q, p, body, u) => {
   const code = String(body.code || '').trim();
