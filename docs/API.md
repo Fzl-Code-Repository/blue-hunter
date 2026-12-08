@@ -1,1 +1,47 @@
-IyBCbHVlSHVudGVyIEFQSSDlpZHnuqYgdjHvvIjliY3lkI7nq6/llK/kuIDmjqXlj6PpnaLvvIkKCkJhc2U6IGBodHRwOi8vMTI3LjAuMC4xOjk2MDBg44CC57uf5LiA5ZON5bqU77ya5oiQ5YqfIGB7b2s6dHJ1ZSxkYXRhOi4uLn1g77yM5aSx6LSlIGB7b2s6ZmFsc2UsZXJyb3I6Ii4uLiJ9YOOAguaJgOacieS7t+agvOWtl+auteS4uiBudW1iZXLvvIznmb7liIbmr5TkuLogbnVtYmVy77yI5LiN5bimJe+8ieOAguaXtumXtCBgWVlZWS1NTS1ERCBISDptbTpzc2DjgIIKCiMjIOihjOaDhQotIGBHRVQgL2FwaS9xdW90ZT9jb2Rlcz1zejAwMjE4NSxzaDYwMDIyN2Ag4oaSIGBbe2NvZGUsbmFtZSxwcmljZSxwcmV2LG9wZW4saGlnaCxsb3cscGN0LHZvbCxhbW91bnQsdHVybixwZSx2b2xfcmF0aW8sYXZnLGJpZDEsYmlkMV92b2wsYXNrMSxhc2sxX3ZvbCxsaW1pdF91cCxsaW1pdF9kb3duLHRpbWV9XWAKLSBgR0VUIC9hcGkva2xpbmU/Y29kZT1zejAwMjE4NSZkYXlzPTYwYCDihpIgYFt7ZGF0ZSxvcGVuLGNsb3NlLGhpZ2gsbG93LHZvbH1dYO+8iHFmce+8iQotIGBHRVQgL2FwaS9pbmRpY2F0b3JzP2NvZGU9Li4uJmRheXM9NjBgIOKGkiBge21hNSxtYTEwLG1hMjAsbWE2MCxwb3MyMCxoaWdoMjAsbG93MjAsY2hnNSxjaGcyMH1g77yIcG9zMjA9MjDml6XljLrpl7Tnmb7liIbkvY0wLTEwMO+8iQotIGBHRVQgL2FwaS9mbG93P2NvZGU9Li4uJmRheXM9MTBgIOKGkiBgW3tkYXRlLG1haW4sZWxnLGJpZyxtaWQsc21hbGx9XWAg5Y2V5L2N5Lq/5YWD77yI5Lic6LSiIGZmbG9377yM5aSx6LSl5pe2IGBkYXRhOm51bGxgICsgZXJyb3Ig5o+Q56S677yM5YmN56uv6KaB6IO956m65oCB77yJCgojIyDluILlnLoKLSBgR0VUIC9hcGkvbWFya2V0L3dpZHRoYCDihpIgYHt1cCxkb3duLGZsYXQsbGltaXRfdXAsbGltaXRfZG93bixibG93bijngrjmnb/mlbApLGJsb3duX3JhdGUsYW1vdW50KOS6vyksbWFpbl9uZXQo5Lq/KSxtZWRpYW5fcGN0fWAKLSBgR0VUIC9hcGkvbWFya2V0L3NlY3RvcnM/dHlwZT1pbmR1c3RyeXxjb25jZXB0Jm9yZGVyPXVwfGZsb3cmdG9wPTIwYCDihpIgYFt7bmFtZSxjb2RlLHBjdCxtYWluX25ldCxsZWFkZXI6e25hbWUscGN0fX1dYAotIGBHRVQgL2FwaS9tYXJrZXQvc2VudGltZW50YCDihpIgYHtzY29yZSgwLTEwMCksbGFiZWwo5p6B5Ya3L+WGsOeCuS/kuK3mgKcv5YGP54OtL+i/h+eDrSksZGVsdGFfcHJldixjb25jZW50cmF0aW9uKOacgOmrmOi/nuadvyksbGFkZGVyLGFsZXJ0czpbe3R5cGUsdGV4dH1dfWDvvIjop4TliJnlvJXmk47vvJrmtqjot4zmr5Qv54K45p2/546HL+S4u+WKm+WHgOminS/ov57mnb/pq5jluqbliqDmnYPvvIkKLSBgR0VUIC9hcGkvbWFya2V0L25ld3M/bGltaXQ9MzBgIOKGkiBgW3t0aW1lLHRpdGxlLHNvdXJjZSx1cmx9XWAKLSBgR0VUIC9hcGkvY2FsZW5kYXI/bW9udGg9MjAyNi0xMmAg4oaSIGBbe2RhdGUsaXNfdHJhZGluZyxwY3QsYW1vdW50LGV2ZW50czpbe2tpbmQsdGV4dH1dfV1gICsg5pyI57uf6K6hCi0gYEdFVCAvYXBpL21hY3JvYCDihpIg5a6P6KeC572X55uY5Y2h5pWw57uEIGBbe2tleSxuYW1lLHZhbHVlLHBjdCx1bml0LHRpbWUsc291cmNlfV1g77yIQTUwL+e6s+acny/mgZLmjIcvQ05IL0RYWS/kvKbmlabph5Ev5LiK6YeR5omAL+W4g+ayuSArIOWFqOeQg+aMh+aVsOe9keagvO+8iQotIGBHRVQgL2FwaS9mdW5kL292ZXJ2aWV3YCDihpIgRVRGL0xPRiDnm5jlj6Pnu5/orqEgKyDlnLrlpJblh4DlgLznu5/orqEgKyDliIbnsbvorqHmlbAKLSBgR0VUIC9hcGkvZnVuZC9ob3Q/dHlwZT1ldGZ8b3RjYCDihpIg54Ot6Zeo5qacCgojIyDpm7fovr4KLSBgR0VUIC9hcGkvcmFkYXIvYXVjdGlvbj9kYXRlPWAg4oaSIOernuS7t+i1sOWKvyjliIbpkp/ngrkpK+a2qOi3jOWIhuW4g+ebtOaWueahtivkuIrmtqjkuIvot4zlrrbmlbAKLSBgR0VUIC9hcGkvcmFkYXIvaW50cmFkYXlgIOKGkiDlvILliqjliJfooaggYFt7Y29kZSxuYW1lLHBjdCx2b2xfcmF0aW8sZXZlbnQo5oCl5ouJL+i3s+awtC/lsIHmnb8v54K45p2/KSx0aW1lfV1gCi0gYEdFVCAvYXBpL3JhZGFyL2ZhY3RvcnM/ZGF0ZT1gIOKGkiDmr4/ml6Xlm6DlrZDlupPmjpLooYwKCiMjIOS6p+S4mumTvgotIGBHRVQgL2FwaS9jaGFpbi9saXN0YCDihpIgOCDmnaHnsr7nvJbpk74gYFt7aWQsbmFtZSx0aWVyX2NvbG9yLHNlZ21lbnRzLHN0b2NrcyxkZXNjfV1gCi0gYEdFVCAvYXBpL2NoYWluLzppZGAg4oaSIGB7bm9kZXM6W3tpZCxuYW1lLHRpZXI6dXB8bWlkfGRvd24sc3RvY2tzOlt7Y29kZSxuYW1lLHBjdCxtYWluX25ldH1dfV0sZWRnZXM6W3tmcm9tLHRvLG5vdGV9XX1gCi0gYEdFVCAvYXBpL2NoYWluL3NlYXJjaD9xPeWFieaooeWdl2Ag4oaSIOWRveS4remTvi/njq/oioIv5Liq6IKhCgojIyDnrZbnlaUv5Zue5rWLCi0gYEdFVCAvYXBpL3NpZ25hbC90b2RheWAg4oaSIDUg5aWX5L+h5Y+36Kem5Y+R5YiX6KGoCi0gYFBPU1QgL2FwaS9iYWNrdGVzdC9ydW5gIGJvZHkgYHtzdHJhdGVneSxzY29wZSxjb3N0LGZlZSxzdGFydCxlbmQsY2FzaCxiZW5jaG1hcmssbWF4X3Bvc31gIOKGkiBge3Rhc2tfaWR9YO+8m2BHRVQgL2FwaS9iYWNrdGVzdC90YXNrLzppZGAg4oaSIGB7c3RhdHVzLHByb2dyZXNzLHJlcG9ydD99YO+8iOW8guatpe+8jOacrOWcsCBKU09OIOS7u+WKoeihqO+8iQoKIyMg6Ieq6YCJL+e7hOWQiC/npL7ljLrvvIjpnIDnmbvlvZXlpLQgYEF1dGhvcml6YXRpb246IEJlYXJlciA8and0PmDvvIkKLSBgR0VUfFBPU1R8REVMRVRFIC9hcGkvd2F0Y2hsaXN0YCDvvJtgR0VUfFBPU1R8UFVUIC9hcGkvcG9ydGZvbGlvYAotIGBHRVQgL2FwaS9jb21tdW5pdHkvcG9zdHM/dGFiPXJlY29tbWVuZHxmb2xsb3d8bmV3fGhvdGDvvJtgUE9TVCAvYXBpL2NvbW11bml0eS9wb3N0c2DvvJtgUE9TVCAvYXBpL2NvbW11bml0eS9wb3N0cy86aWQvbGlrZXxjb21tZW50YAotIOmJtOadg++8mlJTMjU2IEpXVCDnprvnur/pqoznrb7vvIhKV0tTIOe8k+WtmO+8ie+8jHYyIOeUqOaIt+S4reW/gyBodHRwOi8vMTI3LjAuMC4xOjgwODHvvIzmjqLmtYvlpLHotKXlm57okL0gdjEgaHR0cDovLzEyNy4wLjAuMTo4Nzg477yISE1BQ++8ieOAguWJjeerr+WkjeeUqCBgbG9naW4td2lkZ2V0Lmh0bWxgIOaooeW8j+OAggoKIyMgQUkKLSBgR0VUL1BVVCAvYXBpL2FpL2NvbmZpZ2Ag4oaSIGBbe2lkLGxhYmVsLHByb3ZpZGVyLGJhc2VfdXJsLG1vZGVsLHRlbXBlcmF0dXJlLGVuYWJsZWR9XWDvvIhhcGlLZXkg5Y+qIFBVVCDkuI3lm57mmL7vvIzov5Tlm57miZPnoIHvvIkKLSBgUE9TVCAvYXBpL2FpL2Fza2AgYm9keSBge3F1ZXN0aW9uLCByZWY6e3R5cGU6c3RvY2t8bWFya2V0fHNlY3RvciwgY29kZT99fWAg4oaSIGB7YW5zd2VyLHRvb2xzX2NhbGxlZDpbe3Rvb2wsYXJncyxtc31dLGRpc2NsYWltZXJ9YAogIC0g5ZCO56uvIGFnZW50IGxvb3DvvJrmioogYHF1b3RlL2tsaW5lL2luZGljYXRvcnMvZmxvdy9zZWN0b3JzL25ld3MvY2FsZW5kYXJgIOS9nOS4uiBmdW5jdGlvbiBzY2hlbWEg57uZ5qih5Z6L77yM5pyA5aSaIDYg6L2u5bel5YW36LCD55So77yM5pyA57uI5Zue562U5by65Yi26L+95Yqg5YWN6LSj5aOw5piO44CCCgojIyDliY3nq6/pobXpnaLvvIh3ZWIv77yJCmBpbmRleC5odG1sYCjluILlnLrmgLvop4gpIGByYWRhci5odG1sYCBgY2hhaW4uaHRtbGAgYGZ1bmQuaHRtbGAgYG1hY3JvLmh0bWxgIGBzY3JlZW5lci5odG1sYCBgd2F0Y2hsaXN0Lmh0bWxgIGBzaWduYWwuaHRtbGAgYHBvcnRmb2xpby5odG1sYCBgYmFja3Rlc3QuaHRtbGAgYGNhbGVuZGFyLmh0bWxgIGBjb21tdW5pdHkuaHRtbGAgYHNldHRpbmdzLmh0bWxgIGBzdG9jay5odG1sP2NvZGU9YO+8iOS4quiCoeivpuaDhe+8iQrlhbHkuqvvvJpgYXBwLmNzc2DvvIjkuLvpopjlj5jph48r5Yqo5pWI77yJ44CBYGFwcC5qc2DvvIjlr7zoiKov5oyH5pWw5p2hL+S4u+mimC/or7fmsYLlsIHoo4Uv5pWw5a2X5rua5YqoL+eykuWtkOiDjOaZr++8ieOAggo=
+# BlueHunter API 契约 v1（前后端唯一接口面）
+
+Base: `http://127.0.0.1:9600`。统一响应：成功 `{ok:true,data:...}`，失败 `{ok:false,error:"..."}`。所有价格字段为 number，百分比为 number（不带%）。时间 `YYYY-MM-DD HH:mm:ss`。
+
+## 行情
+- `GET /api/quote?codes=sz002185,sh600227` → `[{code,name,price,prev,open,high,low,pct,vol,amount,turn,pe,vol_ratio,avg,bid1,bid1_vol,ask1,ask1_vol,limit_up,limit_down,time}]`
+- `GET /api/kline?code=sz002185&days=60` → `[{date,open,close,high,low,vol}]`（qfq）
+- `GET /api/indicators?code=...&days=60` → `{ma5,ma10,ma20,ma60,pos20,high20,low20,chg5,chg20}`（pos20=20日区间百分位0-100）
+- `GET /api/flow?code=...&days=10` → `[{date,main,elg,big,mid,small}]` 单位亿元（东财 fflow，失败时 `data:null` + error 提示，前端要能空态）
+
+## 市场
+- `GET /api/market/width` → `{up,down,flat,limit_up,limit_down,blown(炸板数),blown_rate,amount(亿),main_net(亿),median_pct}`
+- `GET /api/market/sectors?type=industry|concept&order=up|flow&top=20` → `[{name,code,pct,main_net,leader:{name,pct}}]`
+- `GET /api/market/sentiment` → `{score(0-100),label(极冷/冰点/中性/偏热/过热),delta_prev,concentration(最高连板),ladder,alerts:[{type,text}]}`（规则引擎：涨跌比/炸板率/主力净额/连板高度加权）
+- `GET /api/market/news?limit=30` → `[{time,title,source,url}]`
+- `GET /api/calendar?month=2026-12` → `[{date,is_trading,pct,amount,events:[{kind,text}]}]` + 月统计
+- `GET /api/macro` → 宏观罗盘卡数组 `[{key,name,value,pct,unit,time,source}]`（A50/纳期/恒指/CNH/DXY/伦敦金/上金所/布油 + 全球指数网格）
+- `GET /api/fund/overview` → ETF/LOF 盘口统计 + 场外净值统计 + 分类计数
+- `GET /api/fund/hot?type=etf|otc` → 热门榜
+
+## 雷达
+- `GET /api/radar/auction?date=` → 竞价走势(分钟点)+涨跌分布直方桶+上涨下跌家数
+- `GET /api/radar/intraday` → 异动列表 `[{code,name,pct,vol_ratio,event(急拉/跳水/封板/炸板),time}]`
+- `GET /api/radar/factors?date=` → 每日因子库排行
+
+## 产业链
+- `GET /api/chain/list` → 8 条精编链 `[{id,name,tier_color,segments,stocks,desc}]`
+- `GET /api/chain/:id` → `{nodes:[{id,name,tier:up|mid|down,stocks:[{code,name,pct,main_net}]}],edges:[{from,to,note}]}`
+- `GET /api/chain/search?q=光模块` → 命中链/环节/个股
+
+## 策略/回测
+- `GET /api/signal/today` → 5 套信号触发列表
+- `POST /api/backtest/run` body `{strategy,scope,cost,fee,start,end,cash,benchmark,max_pos}` → `{task_id}`；`GET /api/backtest/task/:id` → `{status,progress,report?}`（异步，本地 JSON 任务表）
+
+## 自选/组合/社区（需登录头 `Authorization: Bearer <jwt>`）
+- `GET|POST|DELETE /api/watchlist` ；`GET|POST|PUT /api/portfolio`
+- `GET /api/community/posts?tab=recommend|follow|new|hot`；`POST /api/community/posts`；`POST /api/community/posts/:id/like|comment`
+- 鉴权：RS256 JWT 离线验签（JWKS 缓存），v2 用户中心 http://127.0.0.1:8081，探测失败回落 v1 http://127.0.0.1:8788（HMAC）。前端复用 `login-widget.html` 模式。
+
+## AI
+- `GET/PUT /api/ai/config` → `[{id,label,provider,base_url,model,temperature,enabled}]`（apiKey 只 PUT 不回显，返回打码）
+- `POST /api/ai/ask` body `{question, ref:{type:stock|market|sector, code?}}` → `{answer,tools_called:[{tool,args,ms}],disclaimer}`
+  - 后端 agent loop：把 `quote/kline/indicators/flow/sectors/news/calendar` 作为 function schema 给模型，最多 6 轮工具调用，最终回答强制追加免责声明。
+
+## 前端页面（web/）
+`index.html`(市场总览) `radar.html` `chain.html` `fund.html` `macro.html` `screener.html` `watchlist.html` `signal.html` `portfolio.html` `backtest.html` `calendar.html` `community.html` `settings.html` `stock.html?code=`（个股详情）
+共享：`app.css`（主题变量+动效）、`app.js`（导航/指数条/主题/请求封装/数字滚动/粒子背景）。

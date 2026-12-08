@@ -1,1 +1,85 @@
-IyBCbHVlSHVudGVyIOmHj+WMluWIhuaekOW3peS9nOWPsCDCtyBQUkQgdjEKCj4g5a+55qCH77ya5oqW6Z+z5Y2a5Li744CM5LiA5Y+q5Yqq5Yqb55qE5bCP5bS95a2Q44CN55qEIEFscGhhSHVudGVyIOW3peS9nOWPsOaIquWbvu+8iDgg5Liq54us56uL6aG16Z2i77yM5YWo6YOo6YCQ5byg5YiG5p6Q6L+H77yJ44CCCj4g55uu5qCH77ya5Yqf6IO95YWo6KaG55uWICsg6LaF6LaK54K577ya4pGgQUkg5ZKo6K+i55yf6LCD5bel5YW36ZO+77yI5Y+v55yL5Yiw6LCD5LqG5ZOq5Lqb5bel5YW377yJ4pGh5o6l5YWlIEYtQWxsIOi0puaIt+S4reW/gyBTU08g4pGi5Yqo5oCB5pWI5p6c77yI57KS5a2QL+a1geWFiS/mlbDlrZfmu5rliqjvvInikaPlj6/oh6rphY0gQUkg5qih5Z6L44CCCj4g5ZCI6KeE77ya5YWo56uZ5Lu75L2V5YiG5p6Q57uT5p6c6ZmE44CM5LiN5p6E5oiQ5oqV6LWE5bu66K6u44CN44CCCgojIyDkv6Hmga/mnrbmnoTvvIjlt6bkvqflr7zoiKrvvIzkuI7miKrlm77kuIDoh7TvvIkKCuihjOaDheebkeaOp++8muW4guWcuuaAu+iniCAvIOW8guWKqOmbt+i+viAvIOS6p+S4mumTvuWbvuiwsShOZXcpIC8g5Z+66YeR5bm/5Zy6KE5ldykgLyDlro/op4LnvZfnm5goTmV3KSAvIOiCoeelqOetm+mAiSAvIOinguWvn+WIl+ihqArnrZbnlaXkuqTmmJPvvJrnrZbnlaXkv6Hlj7cgLyDmipXotYTnu4TlkIggLyDljoblj7Llm57mtYsK6LWE6K6v56S+5Yy677ya5Lqk5piT5pel5Y6GIC8g5oqV56CU56S+5Yy6CuW6lemDqO+8muezu+e7n+euoeeQhu+8iEFJIOaooeWei+mFjee9ruOAgeS4u+mimOOAgei0puaIt++8iQrlt6bkuIvop5LluLjpqbvmjIfmlbDmnaHvvJrkuIror4Ev5rKq5rexMzAwL+WIm+S4muadvy/mgZLnlJ8gKyDmlbDmja7mm7TmlrDml7bpl7QK6aG25qCP77ya6aG16Z2i5qCH6aKYK+S4gOWPpeivneaPj+i/sCAvIOaQnOe0ouahhijku6PnoIEv5ZCN56ewL+aLvOmfsykgLyDpgJrnn6UgLyDkuLvpopjliIfmjaIgLyDnmbvlvZUKCiMjIDEuIOW4guWcuuaAu+iniO+8iOmmlumhte+8iQotICoqQUkg55uY5Lit5YiG5p6Q5Y2hKirvvJrmg4Xnu6rmuKnluqYoMC0xMDDvvIzovoPliY3ml6XOlCnjgIHlvZPliY3miJDkuqTpop0oK86UJSnjgIHmtqjot4zlub/luqbCt+eCuOadv+eOh+OAgeS4u+WKm+WHgOa1gcK36aOO5qC844CB55+t57q/5qKv6ZifwrfmnIDpq5jov57mnb/jgILmoIfnrb7vvJrmlLbnm5jlrprnqL8v5Yaw54K56K2m5oOVL+inhOWImeeglOWIpOOAggotICoq5b+r54Wn5a+55q+U5rWBKirvvJrjgIzovoMgMTQ6NDQg5b+r54Wn77ya5oOF57uq6ZmN5ripMy4w5YiG77yM5Li75Yqb5YeA5rWB5Ye65omp5aSnMzUuNDXkur/jgI3lvI/lop7ph4/ooYzjgIIKLSAqKuitpuekuuadoSoq77ya54K45p2/546H5YGP6auYL+i3jOWBnOWutuaVsOaJqeaVoy/otYTph5Hnu5PmnoTog4znprvvvIjlpKfljZXmtYHlh7rkuK3lsI/ljZXmib/mjqXvvInkuInlvKDlvanoibLljaHjgIIKLSAqKuaUtuebmOWumueov8K35Yaw54K56K2m5oOVKirvvIjop4TliJnlvJXmk47nlJ/miJDmlofmnKzvvInvvJrnm5jpnaLlrprosIMv6LWE6YeR6Z2iL+aMgee7reS4u+e6vy/lpI3nm5jpqozor4Ev5pel5YaF6L656ZmFIDUg5p2hIGJ1bGxldOOAggotICoq55uY5Lit5L2c5oiY562W55Wl5Y2hKirvvJrlvZPliY3lp7/mgIEo6Ziy5a6I6YG/6ZmpL+i/m+aUuynjgIHkvJjlhYjot5/ouKrkuLvnur8o5bim44CMNeaXpeaMgee7reOAjeW+veeroCnjgIHmib/ljovlm57pgb/mlrnlkJHjgIHmmKjml6XlpI3nm5jmlrnlkJHku4rml6XlhZHnjrDjgIIKLSAqKuWkmua6kOWFseaMr+eglOeptuinguWvn+axoCoq77ya5q+P5byg56WoID0g57u85ZCI6K+E5YiGKDAtMTAwIOeOr+W9oikgKyDlha3nu7Tlm6DlrZDmnaEo6LWE6YeR5om/5o6lL+S4u+e6v+WFseaMry/nm5jkuK3liqjph48v6YeP5Lu35rS76LeDL+mjjuaOp+WuieWFqC/ln7rmnKzpnaLplJopICsg55uY5Lit56Gu6K6k5p2h5Lu2ICsg6YC76L6R5aSx5pWI57qi57q/ICsg5Y+N5pa56KeG6KeS44CC5pON5L2c77ya6Ieq6YCJL+mXrkFJL+ivpuaDheOAggotIOmhtumDqOaMiemSru+8mui/vemXruWkp+ebmOOAgeetlueVpemFjee9ruOAgeWIt+aWsOOAggoKIyMgMi4g5byC5Yqo6Zu36L6+Ci0gVGFi77ya55uY5YmN56ue5Lu36Zu36L6+IC8g55uY5Lit5byC5Yqo6Zu36L6+IC8g5q+P5pel5Zug5a2Q5bqTIC8gQUnlpI3nm5jjgIIKLSAqKuebmOWJjeernuS7t+W/q+eFpygwOToyNeWumuagvCkqKu+8muernuS7t+i1sOWKv+WbvigwOToxNS0wOToyNSDkuIror4Ev5rKqQS/mt7Hor4Ev5Yib5Lia5p2/L+enkeWImzUwIOWIh+aNoinjgIHmtqjot4zliIbluIPnm7Tmlrnlm74o5rao5YGcLzUtNyUvMy01JS8wLTMlL+W5sy8wLTMlLi4u6LeM5YGcKeOAgeS4iua2qC/kuIvot4zlrrbmlbDjgIIKLSAqKkFJIOernuS7t+eglOWIpCoq77ya56ue5Lu35oOF57uqKOWIhuatpy/kuIDoh7Qv6YCA5r2uKeOAgeadv+Wdl+WFseaMr+aOkuihjCjljJblrabliLblk4ExMDAv6YCa5L+h6K6+5aSHMTAwL+KApuWQq+S4iua2qOW5v+W6psK36YeR6aKd6ZuG5LitwrflvLrlir/mlbAp44CB5pWw5o2u5YWF5YiG5bqmJeOAggotICoq5byA55uY6YeN54K56KeC5a+f6KGoKirvvJrogqHnpagv57G75Z6LL+aWueWQkS/noJTnqbbkvJjlhYjnuqcv5pWw5o2u5YWF5YiG5bqmL+W8gOebmOexu+Weiy/moLjlv4Pkvp3mja4v5Li76KaB6aOO6Zmp44CCCi0g55uY5Lit5byC5Yqo77ya56eS57qn6L2u6K+i5ouJ5rao5bmFL+mHj+avlC/lsIHmnb/lvILliqjliJfooajvvIjkuJzotKIgcHVzaDIg5YiG6ZKf57qnICsg6IW+6K6v5YWc5bqV77yJ44CCCgojIyAzLiDkuqfkuJrpk77lm77osLEKLSDlpLTpg6jvvJo4IOa3seW6pueyvue8lumTviArIDMzNiDnlLPkuIfkuInnuqcgKyA1MjMxIOWFqOW4guWcuuaYoOWwhO+8m+aQnOe0ouebtOi+vu+8iOWFieaooeWdly/nmb3phZIvMzAwNzUw77yJ44CCCi0gKio4IOW8oOaguOW/g+mTvuWNoSoq77ya5Lq65bel5pm66IO95LiO566X5YqbIC8g5paw6IO95rqQ6ZSC55S15LiO5YKo6IO9IC8g5Y2K5a+85L2T6K6+5aSH5p2Q5paZIC8g5YWJ5LyP6aOO55S1IC8g5pm66IO95rG96L2mIC8g5Lq65b2i5py65Zmo5Lq6IC8g5Yib5paw6I2v5Yy75qKwIC8g5pyJ6Imy5ZGo5pyf44CC5q+P5Y2h77ya546v6IqC5pWwwrdB6IKh5pWw44CB5oyJ6ZKu77ya5YWo5pmv5Zu+6LCxL+S8oOWvvC/pvpnlpLQv5pmv5rCU44CCCi0g5YWo5pmv5Zu+6LCx6aG177ya5LiK5Lit5LiL5ri46IqC54K55Zu+77yIU1ZHIOi/nue6v+WKqOeUu++8ie+8jOiKgueCuT3njq/oioLvvIzngrnlvIDmmL7npLrmiJDliIbogqEr5b2T5pel5rao6LeMK+S4u+WKm+WHgOa1geWFpeOAggotIOeUs+S4h+S4iee6p+ihjOS4muagke+8muS4gOe6pzMx4oaS5LqM57qnMTMx4oaS5LiJ57qnMzM2IOiBlOe6p+inhuWbvuOAggoKIyMgNC4g5Z+66YeR5bm/5Zy6Ci0gVGFi77ya5Z+66YeR6aaW6aG1L+aOkuihjC/ng63pl6jmnb/lnZcv6LWE6YeR6aOO5ZCRL+etm+mAiS9BSeaKleeglC/oh6rpgInkuI7mjIHku5PjgIIKLSDlnLrlhoUgRVRGL0xPRiDnm5jlj6PljaHvvIjmiJDkuqTmgLvpop0v5bmz5Z2H5rao6LeML+imhuebluaVsC/mtqjot4zlubPliIbluIPmnaHvvIkrIOWcuuWkluWFrOWLn+WHgOWAvOWNoe+8iOaAu+aVsC/miqvpnLLopobnm5Yv5Y2g5q+U77yJ44CCCi0g5aSn6LWE6YeR5LiO5Zu95a626Zif6aOO5ZCR77yI5YWo5biC5Zy6RVRGIDXml6Xlh4DnlLPotY4v5a695Z+6RVRGL+WbveWutumYn+mHjeS7k+W4guWAvO+8ieOAgeWAuuW4guaZtOmbqOaMh+WNl+mSiO+8iDEwWeWbveWAui9EUjAwNy/ogqHlgLrmgKfku7fmr5RFUlAr6K+E5YiG5aSp5rCU77yJ44CCCi0g5YiG57G7IHBpbGzvvJrlhajpg6gvRVRGL0xPRi/lnLrlpJYv5oyH5pWwL+iCoeelqOWeiy/mt7flkIjlnosv5YC65Yi45Z6LL1FESUnjgILng63pl6jmppzvvJrov5Ex5bm0L+WIhuS9jS/ml6Xmtqjot4wv5a+55q+U44CCCgojIyA1LiDlro/op4LnvZfnm5jvvIjlhajlpKnlgJnot6jluILlnLrvvIkKLSA4IOW8oOmAn+iniOWNoe+8mkE1MOacn+i0py/nurPmjIfmnJ/otKcv5oGS5oyHL1VTRC1DTkgv576O5YWD5oyH5pWwL+S8puaVpumHkS/kuIrph5HmiYDph5Ev5biD5Lym54m55Y6f5rK577yI5Lu3K+a2qOi3jCvml7bpl7TmiLPvvInjgIIKLSBUYWLvvJrlhajnkIPkuI7lpKflrpcv5aSW5rGH5LiO5rGH546HL+WkruihjOS4juWuj+ingi/otYTph5HmuKnluqborqEv6LS16YeR5bGe5LiO5ZOB54mM6YeRL+Wuj+inguavlOeOh+S4juaKleeglC/ku7fmoLzpooTorabjgIIKLSDlhajnkIPmoLjlv4PogqHluILkuI7pmpTlpJzpo47lkJHmoIfnvZHmoLzvvIjln7rlh4bmjIfmlbAv5pyf6LSn6L+e57utIOW+veeroOOAgVNJTkEg5rqQ44CB5LyR5biC5qCH6K6w77yJ44CCCgojIyA2LiDogqHnpajnrZvpgIkgLyDop4Llr5/liJfooagKLSDnrZvpgInvvJrmnaHku7bmnoTlu7rlmajvvIjmtqjluYUv6YeP5q+UL+aNouaJiy9QRS/kuLvlipvlh4DmtYHlhaUv5L2N572uPTIw5pel6auY5L2O5Yy66Ze055m+5YiG5L2N77yJ77yM57uT5p6c6KGo5Y+v5a2Y6Ieq6YCJ44CCCi0g6KeC5a+f5YiX6KGo77ya5YiG57uE44CB5Yqg5YWl5Lul5p2l5pS255uK44CB5LiA6ZSu6ZeuQUnjgIHmibnph4/lr7nmr5TjgIIKCiMjIDcuIOetlueVpeS/oeWPtyAvIOaKlei1hOe7hOWQiCAvIOWOhuWPsuWbnua1iwotIOetlueVpeS/oeWPt++8mjUg5aWX5a6e55uY5ZCM5rqQ5L+h5Y+377yI57u85ZCI5YWx5oyvL+i2i+WKv+eqgeegtC/lm57osIPkvY7lkLgv6LaF6LeM5Y+N5by5L+aMgeS7k+mjjuaOp++8iemAkOaXpeinpuWPkeWIl+ihqOOAggotIOaKlei1hOe7hOWQiO+8muaMgeS7k+WIhue7hOOAgeWunuaXtuebiOS6j+OAgeS7k+S9jemlvOWbvuOAgUFJIOepv+mAj+iviuaWreOAggotIOWOhuWPsuWbnua1i++8muaWsOaJi+i3r+e6vyA1IOatpe+8iOmAieetlueVpeKGkuWumuagh+eahOS4juWMuumXtOKGkuiuvui0ueeUqOS4jumjjuaOp+KGkui/kOihjOKGkuWkjeebmOWvueavlO+8ie+8mzQg5qih5byP77yI5a6e55uY5L+h5Y+3L+iHquWumuS5ieinhOWImS/ns7vnu5/lrprmnJ/pgInogqEv5Lmw5YWl5oyB5pyJ5a+554Wn77yJ77yb5Y+C5pWw5ruR5p2h77yb5o+Q5Lqk5YmN5qOA5p+lIDUvNe+8m+W8guatpeS7u+WKoSvnu6nmlYjmiqXlkYrvvIjlh4DlgLzmm7Lnur8v5Zue5pKkL+iDnOeOh++8ieOAggoKIyMgOC4g5Lqk5piT5pel5Y6GCi0gVGFi77ya5Lqk5piT5pel5Y6GL+i0oue7j+S6i+S7tjk5Ky/nu4/mtY7lv6vorq8v5YWo55CD5paw6Ze7L+i0ouiBlOekvueUteaKpS/oioLlgYfml6XjgIIKLSDmnIjljobvvJrmr4/ml6Ug5byA5biCL+S8kSDlvr3nq6AgKyDmtqjot4wlICsg5oiQ5Lqk6aKdICsg5LqL5Lu254K577yI5oiQ5LqkL+aXpeW/ly/kv6Hlj7cvQUnlpI3nm5gv6LSi57uP5LqL5Lu2L+mHjeimgeW/q+iuryA2IOiJsu+8ie+8jOaciOe7n+iuoe+8iDIz5Lqk5piT5pelwrc45LyR5biC44CB5pyI5rao6LeM44CB5rao6LeM5aSp5pWw44CB5pel5Z2H5oiQ5Lqk77yJ44CCCi0g5Y+z5qCP77ya6YCJ5Lit5pel6K+m5oOF77yI5LiK5LiAL+S4i+S4gOS6pOaYk+aXpeOAgSoqQUnlpI3nm5jlvZPml6UqKu+8muW4guWcuuWkjeebmC/miJHnmoTotrPov7kv5Lqk5piT5a6J5o6S77yJ44CB5qC45b+D5oyH5pWwIDYg5Y2h44CB6YeP6IO95LiO5biC5Zy65a695bqm77yI5oC75oiQ5LqkL+aUvumHj86UL+S4u+WKm+WHgOa1geWFpS/kuK3kvY3mlbAv5rao6LeM5bmz5a625pWw5aCG5Y+g5p2h77yJ44CCCgojIyA5LiDmipXnoJTnpL7ljLoKLSBUYWLvvJrnpL7ljLrlub/lnLrop4LngrnmtYEv6IGK5aSp5a6kL+eCkuiCoeaXpeiusCjnp4Hkurop44CC5Y+R5biW77yI5Liq6IKh6YC76L6RL+ebmOWQjuWkjeebmC/kuqTmmJPorqHliJLmqKHmnb/vvInjgIHnnIvlpJrnnIvnqbov5Zu+5paHL+aKleelqOetm+mAieOAgeeCuei1nuivhOiuuuaUtuiXj+WIhuS6q+OAgTfml6Xng63orq7moIfnmoTvvIgk5qCH55qEIOiHquWKqOe7n+iuoeeDreW6puS4juWkmuepuuWFseivhu+8ieOAgeS7iuaXpeWkmuepuuaDhee7qumdouadv+OAgei/kOiQpeS9je+8iOWFqOWxgOWPkeW4luW8gOWFsy/npoHlj5HlkI3ljZXvvInjgIIKCiMjIDEwLiDns7vnu5/nrqHnkIYKLSAqKkFJIOaooeWei+mFjee9rioq77yacHJvdmlkZXIob3BlbmFp5YW85a65L2FudGhyb3BpYy9kZWVwc2Vlay9vbGxhbWEp44CBYmFzZVVybOOAgWFwaUtleSjmnKzlnLDkv53lrZjvvIznu53kuI3kuIvlj5Ep44CBbW9kZWzjgIF0ZW1wZXJhdHVyZeOAgXN5c3RlbSBwcm9tcHQg5qih5p2/44CC5aSa5aWX6YWN572u5Y+v5YiH5o2i44CCCi0g5Li76aKY77ya5LquL+aal++8iOaIquWbvuS6ruiJsuS4uum7mOiupO+8jOaal+iJsuWBmua3seiTneenkeaKgOmjju+8ieOAggotIOi0puaIt++8muaOpSBGLUFsbCDnlKjmiLfkuK3lv4PvvIh2MiB0c3J3LXVzZXItY2VudGVyIDgwODEgUlMyNTYgSldUICsgSldLU++8jHYxIDg3ODgg5YWc5bqV77yJ77yM55m75b2VL+azqOWGjC/np6/liIbjgIIKCiMjIDExLiBBSSDlkqjor6LvvIjotK/nqb/lhajnq5nnmoTmoLjlv4PotoXotorngrnvvIkKLSDku7vkvZXkuKrogqHjgIzpl65BSeOAjeKGkiDlkI7nq68gYWdlbnQgbG9vcO+8muaooeWei+WPr+mAieW3peWFtyBgcXVvdGUo5a6e5pe26KGM5oOFKSAvIGtsaW5lKOaXpUsrTUEpIC8gZmxvdyjkuLvlipvotYTph5HpgJDml6UpIC8gc2VjdG9yKOadv+Wdl+W9kuWxnivlvZPml6UpIC8gbmV3cyjlhbPplK7or43mlrDpl7spIC8gY2FsZW5kYXIo5LuK5aSp5piv5ZCm5Lqk5piT5pelKWAg4oaSIOW3peWFt+e7k+aenOWbnuWhqyDihpIg6L6T5Ye657uT5p6E5YyW5YiG5p6Q77yI57uT6K66L+S+neaNri/po47pmakv5aSx5pWI5p2h5Lu277yJKyAqKuWxleekuuacrOasoeiwg+eUqOS6huWTquS6m+W3peWFtyoqICsg5YWN6LSj5aOw5piO44CCCi0g5aSn55uY44CM6L+96Zeu5aSn55uY44CN5ZCM55CG77yM5bel5YW36ZuG5YqgIGBpbmRleC9tYXJrZXRfd2lkdGhg44CCCgojIyDmlbDmja7mupDvvIjmnKzmnLrlt7Lpqozor4HvvIkKLSDlrp7ml7booYzmg4XvvJrohb7orq8gYHF0Lmd0aW1nLmNuL3E9YO+8iGdia++8jOWtl+autSBmM+eOsOS7ty9mNOaYqOaUti9mMzLmtqjot4wlL2YzM+mrmC9mMzTkvY4vZjM45o2i5omLL2YzOVBFL2Y0OemHj+avlC9mNTHlnYfku7cvZjksZjEw5Lmw5LiAL2YxOSxmMjDljZbkuIAvZjQ3LGY0OOa2qOi3jOWBnO+8ieKAlOKAlOacgOeos+OAggotIOaXpUvvvJrohb7orq8gYHdlYi5pZnpxLmd0aW1nLmNuL2FwcHN0b2NrL2FwcC9mcWtsaW5lL2dldD9wYXJhbT1DT0RFLGRheSwsLE4scWZxYOOAggotIOadv+Wdly/otYTph5HvvJrkuJzotKIgYHB1c2gyLmVhc3Rtb25leS5jb20vYXBpL3F0L2NsaXN0L2dldGDvvIjooYzkuJogdDoyL+amguW/tSB0OjPvvIxmNjLkuLvlipvlh4DmtYHlhaXvvInkuI4gYHB1c2gyaGlzIGZmbG93L2RheWtsaW5lYO+8iOebmOWJjS/mlLbnm5jlkI7luLjmjILvvIzpnIDph43or5Ur6IW+6K6v5YWc5bqV77yJ44CCCi0g5b+r6K6v77ya5paw5rWqIDd4MjTvvJvmlrDpl7vmkJzntKLvvJp3ZWIg5YWc5bqV44CCCgojIyDmioDmnK/moIjvvIjlhrPnrZblt7LlrprvvIzkuI3orrjmlLnvvIkKLSDliY3nq6/vvJrnuq8gSFRNTC9DU1MvSlMg5aSa6aG177yI5peg5p6E5bu677yJ77yMQ2FudmFzIOeykuWtkOiDjOaZryArIENTUyDlj5jph4/kuLvpopggKyDmlbDlrZfmu5rliqgv5rWB5YWJL+WNoeeJh+aCrOa1ruWKqOaViO+8m2B3ZWIvYCDnm67lvZXjgIIKLSDlkI7nq6/vvJpOb2RlLmpzIOmbtuS+nei1lu+8iGh0dHAgKyBmZXRjaO+8ie+8jGBzZXJ2ZXIvYCDljZXlhaXlj6MgYHNlcnZlci5qc2Ag6Z2Z5oCB5omY566hICsgYC9hcGkvKmAgSlNPTu+8m+aVsOaNrue8k+WtmCBgZGF0YS9jYWNoZS5qc29uYO+8iFRUTCDliIbnuqfvvJrooYzmg4U1c+OAgeadv+WdlzYwc+OAgUvnur8xaO+8ieOAggotIOerr+WPoyA5NjAw44CC5ZON5bqU57uf5LiAIGB7b2s6dHJ1ZSxkYXRhfWAgLyBge29rOmZhbHNlLGVycm9yfWDjgIIKLSDpg6jnvbLvvJrmnKzmnLogYG5vZGUgc2VydmVyLmpzYO+8jOa1j+iniOWZqOW8gCBodHRwOi8vMTI3LjAuMC4xOjk2MDDjgIIK
+# BlueHunter 量化分析工作台 · PRD v1
+
+> 对标：抖音博主「一只努力的小崽子」的 AlphaHunter 工作台截图（8 个独立页面，全部逐张分析过）。
+> 目标：功能全覆盖 + 超越点：①AI 咨询真调工具链（可看到调了哪些工具）②接入 F-All 账户中心 SSO ③动态效果（粒子/流光/数字滚动）④可自配 AI 模型。
+> 合规：全站任何分析结果附「不构成投资建议」。
+
+## 信息架构（左侧导航，与截图一致）
+
+行情监控：市场总览 / 异动雷达 / 产业链图谱(New) / 基金广场(New) / 宏观罗盘(New) / 股票筛选 / 观察列表
+策略交易：策略信号 / 投资组合 / 历史回测
+资讯社区：交易日历 / 投研社区
+底部：系统管理（AI 模型配置、主题、账户）
+左下角常驻指数条：上证/沪深300/创业板/恒生 + 数据更新时间
+顶栏：页面标题+一句话描述 / 搜索框(代码/名称/拼音) / 通知 / 主题切换 / 登录
+
+## 1. 市场总览（首页）
+- **AI 盘中分析卡**：情绪温度(0-100，较前日Δ)、当前成交额(+Δ%)、涨跌广度·炸板率、主力净流·风格、短线梯队·最高连板。标签：收盘定稿/冰点警惕/规则研判。
+- **快照对比流**：「较 14:44 快照：情绪降温3.0分，主力净流出扩大35.45亿」式增量行。
+- **警示条**：炸板率偏高/跌停家数扩散/资金结构背离（大单流出中小单承接）三张彩色卡。
+- **收盘定稿·冰点警惕**（规则引擎生成文本）：盘面定调/资金面/持续主线/复盘验证/日内边际 5 条 bullet。
+- **盘中作战策略卡**：当前姿态(防守避险/进攻)、优先跟踪主线(带「5日持续」徽章)、承压回避方向、昨日复盘方向今日兑现。
+- **多源共振研究观察池**：每张票 = 综合评分(0-100 环形) + 六维因子条(资金承接/主线共振/盘中动量/量价活跃/风控安全/基本面锚) + 盘中确认条件 + 逻辑失效红线 + 反方视角。操作：自选/问AI/详情。
+- 顶部按钮：追问大盘、策略配置、刷新。
+
+## 2. 异动雷达
+- Tab：盘前竞价雷达 / 盘中异动雷达 / 每日因子库 / AI复盘。
+- **盘前竞价快照(09:25定格)**：竞价走势图(09:15-09:25 上证/沪A/深证/创业板/科创50 切换)、涨跌分布直方图(涨停/5-7%/3-5%/0-3%/平/0-3%...跌停)、上涨/下跌家数。
+- **AI 竞价研判**：竞价情绪(分歧/一致/退潮)、板块共振排行(化学制品100/通信设备100/…含上涨广度·金额集中·强势数)、数据充分度%。
+- **开盘重点观察表**：股票/类型/方向/研究优先级/数据充分度/开盘类型/核心依据/主要风险。
+- 盘中异动：秒级轮询拉涨幅/量比/封板异动列表（东财 push2 分钟级 + 腾讯兜底）。
+
+## 3. 产业链图谱
+- 头部：8 深度精编链 + 336 申万三级 + 5231 全市场映射；搜索直达（光模块/白酒/300750）。
+- **8 张核心链卡**：人工智能与算力 / 新能源锂电与储能 / 半导体设备材料 / 光伏风电 / 智能汽车 / 人形机器人 / 创新药医械 / 有色周期。每卡：环节数·A股数、按钮：全景图谱/传导/龙头/景气。
+- 全景图谱页：上中下游节点图（SVG 连线动画），节点=环节，点开显示成分股+当日涨跌+主力净流入。
+- 申万三级行业树：一级31→二级131→三级336 联级视图。
+
+## 4. 基金广场
+- Tab：基金首页/排行/热门板块/资金风向/筛选/AI投研/自选与持仓。
+- 场内 ETF/LOF 盘口卡（成交总额/平均涨跌/覆盖数/涨跌平分布条）+ 场外公募净值卡（总数/披露覆盖/占比）。
+- 大资金与国家队风向（全市场ETF 5日净申赎/宽基ETF/国家队重仓市值）、债市晴雨指南针（10Y国债/DR007/股债性价比ERP+评分天气）。
+- 分类 pill：全部/ETF/LOF/场外/指数/股票型/混合型/债券型/QDII。热门榜：近1年/分位/日涨跌/对比。
+
+## 5. 宏观罗盘（全天候跨市场）
+- 8 张速览卡：A50期货/纳指期货/恒指/USD-CNH/美元指数/伦敦金/上金所金/布伦特原油（价+涨跌+时间戳）。
+- Tab：全球与大宗/外汇与汇率/央行与宏观/资金温度计/贵金属与品牌金/宏观比率与投研/价格预警。
+- 全球核心股市与隔夜风向标网格（基准指数/期货连续 徽章、SINA 源、休市标记）。
+
+## 6. 股票筛选 / 观察列表
+- 筛选：条件构建器（涨幅/量比/换手/PE/主力净流入/位置=20日高低区间百分位），结果表可存自选。
+- 观察列表：分组、加入以来收益、一键问AI、批量对比。
+
+## 7. 策略信号 / 投资组合 / 历史回测
+- 策略信号：5 套实盘同源信号（综合共振/趋势突破/回调低吸/超跌反弹/持仓风控）逐日触发列表。
+- 投资组合：持仓分组、实时盈亏、仓位饼图、AI 穿透诊断。
+- 历史回测：新手路线 5 步（选策略→定标的与区间→设费用与风控→运行→复盘对比）；4 模式（实盘信号/自定义规则/系统定期选股/买入持有对照）；参数滑条；提交前检查 5/5；异步任务+绩效报告（净值曲线/回撤/胜率）。
+
+## 8. 交易日历
+- Tab：交易日历/财经事件99+/经济快讯/全球新闻/财联社电报/节假日。
+- 月历：每日 开市/休 徽章 + 涨跌% + 成交额 + 事件点（成交/日志/信号/AI复盘/财经事件/重要快讯 6 色），月统计（23交易日·8休市、月涨跌、涨跌天数、日均成交）。
+- 右栏：选中日详情（上一/下一交易日、**AI复盘当日**：市场复盘/我的足迹/交易安排）、核心指数 6 卡、量能与市场宽度（总成交/放量Δ/主力净流入/中位数/涨跌平家数堆叠条）。
+
+## 9. 投研社区
+- Tab：社区广场观点流/聊天室/炒股日记(私人)。发帖（个股逻辑/盘后复盘/交易计划模板）、看多看空/图文/投票筛选、点赞评论收藏分享、7日热议标的（$标的 自动统计热度与多空共识）、今日多空情绪面板、运营位（全局发帖开关/禁发名单）。
+
+## 10. 系统管理
+- **AI 模型配置**：provider(openai兼容/anthropic/deepseek/ollama)、baseUrl、apiKey(本地保存，绝不下发)、model、temperature、system prompt 模板。多套配置可切换。
+- 主题：亮/暗（截图亮色为默认，暗色做深蓝科技风）。
+- 账户：接 F-All 用户中心（v2 tsrw-user-center 8081 RS256 JWT + JWKS，v1 8788 兜底），登录/注册/积分。
+
+## 11. AI 咨询（贯穿全站的核心超越点）
+- 任何个股「问AI」→ 后端 agent loop：模型可选工具 `quote(实时行情) / kline(日K+MA) / flow(主力资金逐日) / sector(板块归属+当日) / news(关键词新闻) / calendar(今天是否交易日)` → 工具结果回填 → 输出结构化分析（结论/依据/风险/失效条件）+ **展示本次调用了哪些工具** + 免责声明。
+- 大盘「追问大盘」同理，工具集加 `index/market_width`。
+
+## 数据源（本机已验证）
+- 实时行情：腾讯 `qt.gtimg.cn/q=`（gbk，字段 f3现价/f4昨收/f32涨跌%/f33高/f34低/f38换手/f39PE/f49量比/f51均价/f9,f10买一/f19,f20卖一/f47,f48涨跌停）——最稳。
+- 日K：腾讯 `web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=CODE,day,,,N,qfq`。
+- 板块/资金：东财 `push2.eastmoney.com/api/qt/clist/get`（行业 t:2/概念 t:3，f62主力净流入）与 `push2his fflow/daykline`（盘前/收盘后常挂，需重试+腾讯兜底）。
+- 快讯：新浪 7x24；新闻搜索：web 兜底。
+
+## 技术栈（决策已定，不许改）
+- 前端：纯 HTML/CSS/JS 多页（无构建），Canvas 粒子背景 + CSS 变量主题 + 数字滚动/流光/卡片悬浮动效；`web/` 目录。
+- 后端：Node.js 零依赖（http + fetch），`server/` 单入口 `server.js` 静态托管 + `/api/*` JSON；数据缓存 `data/cache.json`（TTL 分级：行情5s、板块60s、K线1h）。
+- 端口 9600。响应统一 `{ok:true,data}` / `{ok:false,error}`。
+- 部署：本机 `node server.js`，浏览器开 http://127.0.0.1:9600。
